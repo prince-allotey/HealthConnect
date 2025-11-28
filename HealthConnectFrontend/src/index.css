@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 210 40% 98%;
+    --foreground: 215 25% 27%;
+
+    /* Card surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    /* Popover surfaces */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    /* Primary - Medical Blue */
+    --primary: 210 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 100% 95%;
+    --primary-dark: 210 100% 40%;
+
+    /* Secondary - Clean Gray */
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 215 25% 27%;
+
+    /* Accent - Health Green */
+    --accent: 142 76% 45%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 142 76% 95%;
+
+    /* Muted states */
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Destructive states */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success */
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 210 100% 50%;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 100% 50%), hsl(195 100% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(142 76% 45%), hsl(160 84% 39%));
+    --gradient-hero: linear-gradient(135deg, hsl(210 100% 50% / 0.05), hsl(142 76% 45% / 0.05));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(210 100% 50% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(210 100% 50% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(210 100% 50% / 0.15);
+    --shadow-xl: 0 20px 25px -5px hsl(210 100% 50% / 0.2);
+
+    /* Transitions */
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 28% 17%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 28% 20%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 28% 20%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 100% 25%;
+    --primary-dark: 210 100% 45%;
+
+    --secondary: 215 28% 25%;
+    --secondary-foreground: 210 40% 98%;
+
+    --accent: 142 76% 50%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 142 76% 25%;
+
+    --muted: 215 28% 25%;
+    --muted-foreground: 215 20% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 50%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 215 28% 30%;
+    --input: 215 28% 30%;
+    --ring: 210 100% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(210 100% 55%), hsl(195 100% 55%));
+    --gradient-accent: linear-gradient(135deg, hsl(142 76% 50%), hsl(160 84% 44%));
+    --gradient-hero: linear-gradient(135deg, hsl(210 100% 55% / 0.1), hsl(142 76% 50% / 0.1));
+
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.4);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
